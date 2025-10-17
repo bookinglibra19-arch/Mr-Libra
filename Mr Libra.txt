@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr Libra | Hip Hop Artist</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Mr Libra</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Welcome to the Official Site of Mr Libra</h2>
+      <p>Hip Hop artist active since 2004. Explore my journey, listen to my tracks, and check out upcoming shows.</p>
+      <a href="music.html" class="cta">Listen Now</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2004–2025 Mr Libra. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
+
+<!-- about.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Mr Libra</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>About Mr Libra</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <p>Mr Libra is a Hip Hop artist who has been active in the music scene since 2004. His sound blends classic hip-hop rhythms with new school storytelling, earning him recognition as one of Zambia's most authentic voices in the genre.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2004–2025 Mr Libra. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
+
+<!-- music.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music | Mr Libra</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Music</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Tracks</h2>
+      <audio controls src="https://example.com/track1.mp3"></audio>
+      <audio controls src="https://example.com/track2.mp3"></audio>
+    </section>
+    <section>
+      <h2>Videos</h2>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/example1" frameborder="0" allowfullscreen></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2004–2025 Mr Libra. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
+
+<!-- gallery.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Mr Libra</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Gallery</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="gallery">
+      <img src="https://example.com/photo1.jpg" alt="Mr Libra performing live">
+      <img src="https://example.com/photo2.jpg" alt="Mr Libra studio session">
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2004–2025 Mr Libra. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
+
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Mr Libra</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Contact</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Get in Touch</h2>
+      <p>Email: <a href="mailto:mr.libramusic@example.com">mr.libramusic@example.com</a></p>
+      <p>Follow on social media for updates and shows.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2004–2025 Mr Libra. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
